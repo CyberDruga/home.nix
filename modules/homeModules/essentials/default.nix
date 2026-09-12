@@ -53,7 +53,7 @@
           obsidian
           pavucontrol
           vlc
-          youtube-music
+          pear-desktop
 
           (writeShellScriptBin "nixwhere" ''
             which $@ | xargs -I {} readlink -f {}
@@ -68,7 +68,7 @@
 
           inputs'.neovim-config.packages.nvim
 
-          inputs'.zen-browser.packages.twilight
+          inputs'.zen-browser.packages.default
 
         ]
         ++ (with inputs'.unstable.legacyPackages; [
