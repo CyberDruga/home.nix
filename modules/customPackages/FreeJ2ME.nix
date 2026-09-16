@@ -12,13 +12,13 @@
   perSystem =
     { pkgs, ... }:
     {
-      packages.FreeJ2ME =
+      packages.freeJ2ME =
         with pkgs;
         stdenv.mkDerivation rec {
-          name = "FreeJ2ME";
+          name = "freeJ2ME";
           version = "2018-09-07";
           src = fetchzip {
-            url = "https://sinalbr.dl.sourceforge.net/project/freej2me/freej2me_${version}.zip";
+            url = "mirror://sourceforge/freej2me/freej2me_${version}.zip";
             hash = "sha256-A8PQANYje7S2Th5x8n6dkssgpa4dpgMrWxtIPNeH5mc=";
           };
 
@@ -34,6 +34,7 @@
 
             chmod +x $out/bin/freeJ2ME
           '';
+
         };
     };
 }
