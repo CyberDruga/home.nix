@@ -20,6 +20,7 @@
         oversteer
         mangohud
         # nvtopPackages.nvidia
+        calibre
         podman-compose
         protontricks
         sshfs
