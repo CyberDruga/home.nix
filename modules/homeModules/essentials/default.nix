@@ -55,6 +55,9 @@
           vlc
           pear-desktop
 
+          wl-clipboard
+          nix-search-tv
+
           (writeShellScriptBin "nixwhere" ''
             which $@ | xargs -I {} readlink -f {}
           '')
@@ -71,9 +74,11 @@
           inputs'.zen-browser.packages.default
 
         ]
+
         ++ (with inputs'.unstable.legacyPackages; [
           ghostty
           jujutsu
+          wlr-utils
         ]);
     in
 
