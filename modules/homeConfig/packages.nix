@@ -34,6 +34,7 @@
           ${yt-dlp}/bin/yt-dlp --write-comments --no-download $@
         '')
 
+        nix-search-tv
       ];
     };
 }

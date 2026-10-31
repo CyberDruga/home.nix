@@ -9,6 +9,7 @@
         # gamescope
         dolphin-emu
         stremio-linux-shell
+        wlr-utils
       ];
     }
   );
