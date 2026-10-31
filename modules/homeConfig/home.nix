@@ -21,6 +21,8 @@
 
       {
 
+        desktop-fix.enable = false;
+
         mygnome.enable = true;
         mynushell.enable = true;
 
