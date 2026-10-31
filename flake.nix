@@ -11,6 +11,7 @@
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
     neovim-config.url = "github:CyberDruga/neovim.nix";
     jujutsu.url = "github:jj-vcs/jj";
+    grabit.url = "git+https://heliopolis.live/creations/grabit.git";
     colmena = {
       url = "github:zhaofengli/colmena";
       inputs.nixpkgs.follows = "nixpkgs";
