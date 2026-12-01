@@ -32,6 +32,7 @@
           prismlauncher
           krita
           opencode
+          apx
 
           rbw
           pinentry-qt
