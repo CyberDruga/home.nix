@@ -17,8 +17,10 @@
     };
 
     homeModules.myHomeConfig =
-      { ... }:
-
+      { config, ... }:
+      let
+        username = "cyberdruga";
+      in
       {
 
         desktop-fix.enable = false;
@@ -30,8 +32,8 @@
 
         # Home Manager needs a bit of information about you and the paths it should
         # manage.
-        home.username = "cyberdruga";
-        home.homeDirectory = "/home/cyberdruga";
+        home.username = username;
+        home.homeDirectory = "/home/${username}";
 
         # Home Manager is pretty good at managing dotfiles. The primary way to manage
         # plain files is through 'home.file'.
@@ -40,6 +42,9 @@
           # # the Nix store. Activating the configuration will then make '~/.screenrc' a
           # # symlink to the Nix store copy.
           # ".screenrc".source = dotfiles/screenrc;
+
+          # you can also create out of store symlinks
+          # ".test".source = config.lib.file.mkOutOfStoreSymlink "/home/${username}/.config/home-manager/";
 
           # # You can also set the file content immediately.
           # ".gradle/gradle.properties".text = ''
