@@ -44,6 +44,12 @@
 
             set-window-option -g mode-keys vi
 
+            # enable ext keys so applications like neovim gets a different key for <tab> and <c-i>
+            set -s extended-keys on
+            set -s extended-keys-format csi-u
+            set -as terminal-features 'xterm-ghostty:extkeys' 
+            set -g allow-passthrough on
+
             bind -N "Split window horizontally" h split-window -h -c "#{pane_current_path}" 
             bind -N "Split window vertically" v split-window -v -c "#{pane_current_path}" 
             bind -N "Create new window" c new-window -c "#{pane_current_path}" 
@@ -73,6 +79,7 @@
             set -g @plugin 'tmux-plugins/tmux-sensible'
 
             set -g @plugin 'tmux-plugins/tmux-resurrect'
+
 
             ${
               if config.mytmux.enableContinuum then
