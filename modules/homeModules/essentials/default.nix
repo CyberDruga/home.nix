@@ -30,7 +30,7 @@
           thunderbird
           lazygit
           firefox
-          vesktop
+          inputs'.unstable.legacyPackages.vesktop
           ferdium
           headsetcontrol
           gnome-tweaks
