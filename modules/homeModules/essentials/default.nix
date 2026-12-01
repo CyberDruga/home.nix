@@ -78,7 +78,13 @@
         ++ (with inputs'.unstable.legacyPackages; [
           ghostty
           jujutsu
-          wlr-utils
+          (pkgs.wlr-utils.overrideAttrs (o: {
+            postFixup = (o.postFixup or "") + ''
+              for f in $out/bin/*; do
+                patchelf "$f" --add-rpath "${pkgs.fontconfig.lib}/lib"
+              done
+            '';
+          }))
         ]);
     in
 
