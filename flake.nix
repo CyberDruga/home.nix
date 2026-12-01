@@ -4,7 +4,7 @@
   inputs = {
 
     # Specify the source of Home Manager and Nixpkgs.
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/*";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     flameshot-pin.url = "nixpkgs/b60793b86201040d9dee019a05089a9150d08b5b";
 
@@ -21,7 +21,7 @@
     import-tree.url = "github:vic/import-tree";
 
     home-manager = {
-      url = "https://flakehub.com/f/nix-community/home-manager/*";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
