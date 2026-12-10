@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "camouflage-nvim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791908692,
+        "narHash": "sha256-k3pVUiP5cKJVmSyi7gEvLwJgkshYX/GsgowwDoTdjvw=",
+        "owner": "zeybek",
+        "repo": "camouflage.nvim",
+        "rev": "c193fd30f40a64d51213f4ba5885b5d5f6890a1d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zeybek",
+        "repo": "camouflage.nvim",
+        "type": "github"
+      }
+    },
     "colmena": {
       "inputs": {
         "nix-github-actions": "nix-github-actions",
@@ -173,11 +189,11 @@
     "jj-nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1780902568,
-        "narHash": "sha256-eT3J6+CsU3h3ecBE1/tdJ0lFaBtXR9W3aUYcCdTG7Js=",
+        "lastModified": 1795714276,
+        "narHash": "sha256-WmcZhya/jcnFkvl0PINbnysTiuFGsjBlVYHSayNDyv8=",
         "owner": "NicolasGB",
         "repo": "jj.nvim",
-        "rev": "33179e2f15cd48b1a661f5a47088aa981c4ec0b5",
+        "rev": "a3ca5ee11c36ac81794e9e8480309b139bd75113",
         "type": "github"
       },
       "original": {
@@ -208,17 +224,18 @@
     },
     "neovim-config": {
       "inputs": {
+        "camouflage-nvim": "camouflage-nvim",
         "jj-nvim": "jj-nvim",
         "neovim-nightly-overlay": "neovim-nightly-overlay",
         "nixCats": "nixCats",
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795404062,
-        "narHash": "sha256-xEftad6EgA6/h6YYFKV9jr6V1e9j2JBrQsaOp1BghYI=",
+        "lastModified": 1796875844,
+        "narHash": "sha256-zEcO4pMPPsIr1APmhUdmNvqEzMMfRdzbowL0MzL+1T4=",
         "owner": "CyberDruga",
         "repo": "neovim.nix",
-        "rev": "9b2740fd9925ea30d3f105f285118954238e4969",
+        "rev": "4a7e32ef5c26a0397fdca7120758a0ddf9d94fc9",
         "type": "github"
       },
       "original": {

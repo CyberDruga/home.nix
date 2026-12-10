@@ -36,11 +36,15 @@
           rbw
           pinentry-qt
         ]
+        # NOTE:
+        # unstable packages
         ++ (with inputs'.unstable.legacyPackages; [
 
           (writeScriptBin "get-comments" ''
             ${yt-dlp}/bin/yt-dlp --write-comments --no-download $@
           '')
+
+          crystal
 
           dolphin-emu
           stremio-linux-shell
