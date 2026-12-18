@@ -35,6 +35,7 @@
 
           apx
           luciole
+          qbittorrent
 
           rbw
           pinentry-qt
