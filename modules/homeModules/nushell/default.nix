@@ -55,6 +55,8 @@
           enable = true;
           package = this.package;
 
+          loadSessionVariables = true;
+
           extraConfig = lib.mkAfter ''
             # Navigates back until it reaches the root of a git repository
             # if none is found it goes to ${this.cdw.workspaceFolder}
